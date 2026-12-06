@@ -13,9 +13,3 @@ output/
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# Friend's tree. It stays on this PC and is not part of this repository.
-ChristmasTree-main/
-
-# Downloaded Christmas-song scripts. Not part of this repository.
-Python-Christmas-Songs-master/
