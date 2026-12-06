@@ -40,7 +40,7 @@ When the environment is on, the prompt starts with `(.venv)`.
 python christmas_tree.py
 ```
 
-Other built-in songs:
+Other built-in songs (they don't sound as good and I may or may not make it any better:
 
 ```powershell
 python christmas_tree.py --theme last_christmas
