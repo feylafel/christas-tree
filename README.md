@@ -40,13 +40,6 @@ When the environment is on, the prompt starts with `(.venv)`.
 python christmas_tree.py
 ```
 
-Other built-in songs (they don't sound as good and I may or may not make it any better:
-
-```powershell
-python christmas_tree.py --theme last_christmas
-python christmas_tree.py --theme traditional
-```
-
 Your own track, starting 18 seconds into the file:
 
 ```powershell
@@ -80,7 +73,7 @@ Options:
 - `--message "M E R R Y   C H R I S T M A S"`: the greeting along the bottom.
 - `--audio path/to/song.mp3`: your own music or video file (`.mp3`, `.m4a`, `.wav`, `.mp4`).
 - `--audio-start 0.0`: how many seconds to skip into `--audio`.
-- `--theme jingle|last_christmas|traditional`: built-in song. Default is `jingle`.
+- `--theme jingle|last_christmas|traditional`: songs (the other 2 not as good though) Default `jingle`.
 - `--no-audio`: silence in the window, or a silent reel.
 - `--loop`: in the window, restart the grow when the clock passes 26 seconds.
 - `--no-loop`: keep the finished tree turning. This is already the default, and it cancels `--loop` if you pass both.
